@@ -1,0 +1,13 @@
+# Biblioteki MSAB i runtime VC++ wyciagane z XAMN Viewer.exe (setup_libs.py) - wlasnosc MSAB, nie publikowac
+lib/
+# zestawy referencyjne .NET (build.cmd bierze je z zainstalowanego runtime)
+refs/
+# skrypty testowe i wyniki eksportow
+_t.cmd
+_p.cmd
+*.console.txt
+_extract_log.txt
+_manifest.csv
+_tree.txt
+*.xry
+*.xrycase
